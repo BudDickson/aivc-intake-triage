@@ -1,6 +1,7 @@
 import { Mermaid } from "@/components/Mermaid";
 import { ApiReferenceSection } from "@/components/docs/ApiReferenceSection";
 import { DataModelSection } from "@/components/docs/DataModelSection";
+import { ProductionReadinessSection } from "@/components/docs/ProductionReadinessSection";
 import {
   BulletList,
   CodeRef,
@@ -16,6 +17,7 @@ const TOC_ITEMS = [
   { id: "integrations", label: "Potential Integration Points" },
   { id: "instrumentation", label: "Instrumentation" },
   { id: "risks", label: "Risks & Fallback Behavior" },
+  { id: "production-readiness", label: "Prototype to Production" },
 ] as const;
 
 const DATA_FLOW_CHART = `flowchart LR
@@ -198,6 +200,8 @@ export default function DocsPage() {
               rules classifier continues to operate offline.
             </p>
           </DocSection>
+
+          <ProductionReadinessSection />
         </div>
       </div>
     </div>
