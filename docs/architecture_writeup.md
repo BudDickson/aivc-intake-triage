@@ -1,0 +1,13 @@
+# Architecture Write-up
+
+The intake triage agent should be built as a small but auditable classification and routing system. The production flow starts with a web enquiry form, validates and normalizes the submission, classifies the request by service line, estimates complexity, enriches the case with rationale and missing information, then routes the case to either the appropriate team lead or a manual-review queue.
+
+For the prototype, I would keep the architecture intentionally simple: a local web app with a synthetic dataset, an intake form, a deterministic classification baseline, and an optional LLM-backed classifier behind a provider interface. The deterministic layer normalizes urgency, company size, industry, and description quality. It then scores service-line keyword groups, estimates complexity using urgency/company-size/risk signals, and applies explicit routing thresholds. This ensures the app remains functional even without an LLM and makes the routing policy easy to inspect and test.
+
+The LLM, if used, should produce structured JSON only. Its role is semantic interpretation and enrichment: summarizing the client need, identifying missing information, producing suggested discovery questions, and detecting ambiguity. It should not own final routing decisions. Final routing should be deterministic, auditable, and based on service line, complexity, confidence, and risk flags.
+
+In production, the system would sit behind an intake API and a durable queue. A triage worker would call the model gateway, apply routing rules, persist decisions to a case database, and write to the CRM or ticketing system. A human review UI would allow analysts or team leads to correct the service line, complexity, and route. Those corrections would become the evaluation dataset for future prompt, taxonomy, or model changes.
+
+Instrumentation should be added from day one. I would log the raw input, normalized fields, classifier version, taxonomy version, predicted service line, complexity, confidence, risk flags, route, model latency, model failure mode, and any human override. Operational dashboards should track intake volume, latency, manual-review rate, model/API errors, integration failures, and manual-review backlog. Quality dashboards should track override rate, high-confidence errors, unknown classification rate, and distribution drift across service lines and complexity levels.
+
+The most important design choice is to make uncertainty visible. The system should save time by auto-routing clear cases, but it should not pretend uncertain cases are solved. Low-confidence, ambiguous, regulated, or high-stakes enquiries should be routed to manual review with a recommendation and rationale.

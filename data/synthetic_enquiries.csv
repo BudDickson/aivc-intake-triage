@@ -1,0 +1,31 @@
+id,description,industry,company_size,urgency,expected_service_line,expected_complexity
+E001,"We need help cleaning up our weekly revenue dashboard and replacing manual spreadsheet reporting.",SaaS,45 employees,normal,data_ai,simple
+E002,"Our hospital network wants to evaluate AI automation for prior authorization workflows across several departments.",Healthcare,8000 employees,high,data_ai,complex
+E003,"We are preparing for SOC 2 and need help mapping controls and evidence collection.",Fintech,180 employees,high,risk_compliance,moderate
+E004,"We need a partner to implement a new CRM and connect it to marketing automation.",Professional services,220 employees,normal,technology_implementation,moderate
+E005,"Our leadership team needs a 3-year growth strategy and operating model redesign.",Manufacturing,1200 employees,normal,strategy_transformation,complex
+E006,"We have bottlenecks in order processing and too many handoffs between teams.",Retail,300 employees,normal,operations_improvement,moderate
+E007,"We need change management and training support for a new internal platform rollout.",Insurance,2500 employees,normal,people_change,moderate
+E008,"We are considering an acquisition and need commercial and financial diligence support.",Private equity,75 employees,high,financial_advisory,complex
+E009,"Need help with systems.",Unknown,unknown,normal,unknown,simple
+E010,"Our ERP migration is failing and the CFO needs an escalation plan this week.",Manufacturing,5000 employees,critical,technology_implementation,complex
+E011,"We want to understand where generative AI could improve internal knowledge search.",Legal,900 employees,normal,data_ai,moderate
+E012,"Can you help with GDPR readiness for our customer data platform?",E-commerce,600 employees,high,risk_compliance,complex
+E013,"We need a quick review of our onboarding process for new customer support hires.",SaaS,80 employees,low,operations_improvement,simple
+E014,"Our sales team is not adopting the new CRM and managers need a training and communications plan.",Technology,450 employees,normal,people_change,moderate
+E015,"We need pricing strategy support before launching into a new market.",Consumer goods,150 employees,normal,strategy_transformation,moderate
+E016,"Build an automated workflow to sync customer records between Salesforce and NetSuite.",B2B software,320 employees,normal,technology_implementation,moderate
+E017,"Our board needs a financial model for fundraising scenarios.",Climate tech,35 employees,high,financial_advisory,moderate
+E018,"We have manual claims processing, compliance concerns, and want AI recommendations urgently.",Insurance,12000 employees,critical,data_ai,complex
+E019,"The supply chain team needs help reducing late shipments and improving planning cadence.",Logistics,700 employees,normal,operations_improvement,moderate
+E020,"We need an executive transformation roadmap covering data, operating model, and adoption.",Banking,15000 employees,high,strategy_transformation,complex
+E021,"Help us select a BI tool and define the first set of sales metrics.",SaaS,60 employees,normal,data_ai,simple
+E022,"We need cybersecurity risk assessment after a vendor incident.",Healthcare,1500 employees,critical,risk_compliance,complex
+E023,"Our finance team wants a lightweight valuation model for a potential partnership.",Media,120 employees,normal,financial_advisory,simple
+E024,"We need to modernize our legacy customer portal and migrate it to the cloud.",Utilities,3000 employees,high,technology_implementation,complex
+E025,"Our teams are resisting a new process and need stakeholder alignment.",Education,900 employees,normal,people_change,moderate
+E026,"We want someone to tell us what to fix first across reporting, process, tech stack, and org structure.",Healthcare,6000 employees,high,strategy_transformation,complex
+E027,"Can you review one spreadsheet model and tell us whether the formulas are reasonable?",Real estate,20 employees,low,financial_advisory,simple
+E028,"We need a chatbot for employees to find HR policies, but the data is messy and adoption is a concern.",Retail,4000 employees,normal,data_ai,complex
+E029,"Our call center has long wait times and inconsistent escalation procedures.",Telecom,1100 employees,normal,operations_improvement,moderate
+E030,"We need HIPAA controls reviewed before launching a patient-facing analytics product.",Healthcare,250 employees,high,risk_compliance,complex
